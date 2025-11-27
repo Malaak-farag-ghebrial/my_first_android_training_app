@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#FFF0F2F5</color>
+    <color name="border">#000000</color>
+    <color name="primaryColor">#673AB7</color>
+    <color name="gradient_color_start">#629AEE</color>
+    <color name="gradient_color_end">#7EACF1</color>
+    <color name="gray_400">#FFBDBDBD</color>
+    <color name="gray_600">#FF757575</color>
+</resources>

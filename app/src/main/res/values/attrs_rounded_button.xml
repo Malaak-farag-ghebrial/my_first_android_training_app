@@ -1,0 +1,10 @@
+<resources>
+    <declare-styleable name="RoundedButton">
+        <attr name="btnText" format="string" />
+        <attr name="btnColor" format="color" />
+        <attr name="btnBorderColor" format="color" />
+        <attr name="btnBorderWidth" format="dimension" />
+        <attr name="btnCornerRadius" format="dimension" />
+        <attr name="btnTextColor" format="color" />
+    </declare-styleable>
+</resources>
